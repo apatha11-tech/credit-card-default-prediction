@@ -1,7 +1,7 @@
 # Credit Risk Intelligence v2
 Educational portfolio demo by Aditya Pathak, with AI assistance for implementation, evaluation and documentation. Not for lending decisions.
 
-Live demo: https://aditya-credit-risk.streamlit.app
+Live demo: [https://aditya-credit-risk.streamlit.app](https://risklens-ai-analytics.streamlit.app/)
 
 Run: `pip install -r requirements.txt` then `streamlit run app.py`. Tests: `python -m unittest -v test_model`.
 
