@@ -4,11 +4,11 @@ import numpy as np
 import json
 from sklearn.calibration import calibration_curve
 from model import ROOT, FEATURES, train, preset, predict, metrics
-st.set_page_config(page_title='Credit Risk Intelligence',page_icon='📊',layout='wide')
+st.set_page_config(page_title='RiskLens AI',page_icon='📊',layout='wide')
 @st.cache_resource
 def load(): return train()
 models,results,fit,yf,test,yt=load()
-st.title('Credit Risk Intelligence')
+st.title('RiskLens AI')
 st.caption('VERSION 2.0  /  MACHINE LEARNING LAB  /  HISTORICAL TAIWAN DATA')
 st.info('Educational simulation only. Use fictional inputs. Not for lending decisions; calibration on historical data does not establish present-day reliability or fairness.')
 name=st.sidebar.selectbox('Active model',list(models)); m,cal,t,pt,raw=models[name]
